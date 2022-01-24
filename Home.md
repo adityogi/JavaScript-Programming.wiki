@@ -1,5 +1,3 @@
-_**# Welcome to the JavaScript-Programming wiki!**_
-
 # JavaScript-Programming
 
 - **Starter files for the challenges in the Learn JavaScript course** JavaScript is the world's most popular programming language.
